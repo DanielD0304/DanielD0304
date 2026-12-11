@@ -1,7 +1,7 @@
 # Daniel Josua Daenecke
 
-ML master's student at KIT · Working student (backend) at Mercedes-Benz Tech Innovation
-Interested in machine learning, quantitative research and probabilistic modelling.
+ML master's student at KIT (Anthropomatics & Cognitive Systems: machine learning, robotics, computer vision) · Working student (backend) at Mercedes-Benz Tech Innovation
+Interested in learning systems, probabilistic modelling and interpretability.
 
 ## Selected projects
 - **[tennis-market-efficiency](https://github.com/DanielD0304/tennis-market-efficiency)**: Can a model beat the pre-match tennis market? 670k matches, walk-forward backtests vs. Pinnacle, Diebold–Mariano tests. Answer: no, and why apparent edges were artifacts.
